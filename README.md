@@ -118,8 +118,6 @@ This makes the abstract OS concepts **tangible and easy to understand** for stud
 ### Waiting Time Graph
 ![Waiting Time Graph](wt_graph.png)
 
-> *Replace images with actual screenshots from your application.*
-
 ---
 
 ## ⚙️ Installation & Requirements
